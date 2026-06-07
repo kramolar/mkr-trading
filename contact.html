@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | MKR Trading</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="dist/style.css" />
+</head>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+  emailjs.init({
+    publicKey: "pO1B6UOUnIemtaMEc",
+  });
+</script>
+
+<body class="bg-cream text-navy overflow-x-hidden">
+  <nav
+    class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-[5%] h-[68px] border-b border-gold/20"
+    style="background: rgba(11, 31, 58, 0.97); backdrop-filter: blur(8px)">
+    <a href="index.html" class="flex items-center"><img src="colored-logo.png" alt="MKR Trading"
+        class="h-14 w-auto" /></a>
+    <ul class="hidden lg:flex items-center gap-7 list-none">
+      <li><a href="index.html" class="nav-link ">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="exports.html" class="nav-link">Exports</a></li>
+      <li><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li>
+        <a href="contact.html"
+          class="bg-gold text-navy text-xs font-bold px-5 py-2 rounded tracking-wider uppercase hover:bg-gold-light transition-colors">Get
+          in Touch</a>
+      </li>
+    </ul>
+    <button onclick="toggleMobile()" class="lg:hidden flex flex-col gap-1.5 p-1" aria-label="Menu">
+      <span class="w-6 h-0.5 bg-white block"></span>
+      <span class="w-6 h-0.5 bg-white block"></span>
+      <span class="w-6 h-0.5 bg-white block"></span>
+    </button>
+  </nav>
+  <div id="mobileMenu"
+    class="hidden fixed top-[68px] left-0 right-0 z-40 flex-col gap-4 px-[5%] py-6 border-t border-gold/20"
+    style="background: #0b1f3a">
+    <a href="index.html" onclick="closeMobile()"
+      class="text-white hover:text-gold text-sm font-medium border-b border-white/10 pb-3 transition-colors">Home</a>
+    <a href="about.html" onclick="closeMobile()"
+      class="text-white hover:text-gold text-sm font-medium border-b border-white/10 pb-3 transition-colors">About</a>
+    <a href="services.html" onclick="closeMobile()"
+      class="text-white hover:text-gold text-sm font-medium border-b border-white/10 pb-3 transition-colors">Services</a>
+    <a href="exports.html" onclick="closeMobile()"
+      class="text-white hover:text-gold text-sm font-medium border-b border-white/10 pb-3 transition-colors">Exports</a>
+    <a href="faq.html" onclick="closeMobile()"
+      class="text-white hover:text-gold text-sm font-medium border-b border-white/10 pb-3 transition-colors">FAQ</a>
+    <a href="contact.html" onclick="closeMobile()"
+      class="bg-gold text-navy text-sm font-bold px-5 py-3 rounded text-center hover:bg-gold-light transition-colors">Get
+      in Touch</a>
+  </div>
+  <div class="page-header">
+    <div class="relative">
+      <span class="section-label">Reach Out</span>
+      <h1 class="font-oswald text-5xl font-bold text-white tracking-wide mb-3">
+        Get in Touch
+      </h1>
+      <p class="text-white/60 text-base max-w-xl leading-relaxed">
+        Whether you need a customs agent, distribution coordination, onward
+        shipment, or want to buy our exports — send us a message and we'll
+        respond within 24 hours.
+      </p>
+    </div>
+  </div>
+
+  <section class="bg-white py-20 px-[5%]">
+    <div class="grid grid-cols-1 lg:grid-cols-5 gap-16 items-start">
+      <div class="lg:col-span-2 reveal">
+        <span class="section-label">Contact Details</span>
+        <h2 class="section-title">Let's Talk About Your Shipment</h2>
+        <p class="text-gray-500 text-sm leading-relaxed mb-8">
+          We're available by email, phone, and WhatsApp. Send us a message and
+          we'll get back to you promptly.
+        </p>
+        <div class="flex flex-col gap-5">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-navy rounded-lg flex items-center justify-center text-xl flex-shrink-0">
+              📧
+            </div>
+            <div>
+              <h4 class="font-semibold text-navy text-sm mb-1">Email</h4>
+              <a href="mailto:info@mkrtrading.com"
+                class="text-gray-500 text-sm hover:text-gold transition-colors">contact@mkr-trading.ca</a>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-navy rounded-lg flex items-center justify-center text-xl flex-shrink-0">
+              📞
+            </div>
+            <div>
+              <h4 class="font-semibold text-navy text-sm mb-1">
+                Phone / WhatsApp
+              </h4>
+              <a href="https://wa.me/1234567890" class="text-gray-500 text-sm hover:text-gold transition-colors">+1 226
+                224 9745</a>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-navy rounded-lg flex items-center justify-center text-xl flex-shrink-0">
+              📍
+            </div>
+            <div>
+              <h4 class="font-semibold text-navy text-sm mb-1">Location</h4>
+              <p class="text-gray-500 text-sm">Mississauga, Canada</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-navy rounded-lg flex items-center justify-center text-xl flex-shrink-0">
+              🕐
+            </div>
+            <div>
+              <h4 class="font-semibold text-navy text-sm mb-1">
+                Response Time
+              </h4>
+              <p class="text-gray-500 text-sm">
+                Within 24 hours on business days
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-3 bg-cream-dark rounded-xl p-8 border border-black/5 reveal">
+        <h3 class="font-oswald text-2xl text-navy mb-6">
+          Send Us an Enquiry
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+          <div class="flex flex-col gap-1.5">
+            <label class="text-xs font-semibold text-navy tracking-wide">Your Name</label>
+            <input id="fname" type="text" placeholder="Full name"
+              class="px-4 py-3 border border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:border-gold transition-colors" />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label class="text-xs font-semibold text-navy tracking-wide">Company</label>
+            <input id="fcompany" type="text" placeholder="Company name"
+              class="px-4 py-3 border border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:border-gold transition-colors" />
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+          <div class="flex flex-col gap-1.5">
+            <label class="text-xs font-semibold text-navy tracking-wide">Email</label>
+            <input id="femail" type="email" placeholder="your@email.com"
+              class="px-4 py-3 border border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:border-gold transition-colors" />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label class="text-xs font-semibold text-navy tracking-wide">Phone / WhatsApp</label>
+            <input id="fphone" type="text" placeholder="+1 234..."
+              class="px-4 py-3 border border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:border-gold transition-colors" />
+          </div>
+        </div>
+        <div class="flex flex-col gap-1.5 mb-4">
+          <label class="text-xs font-semibold text-navy tracking-wide">What do you need?</label>
+          <select id="fservice"
+            class="px-4 py-3 border border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:border-gold transition-colors text-gray-500">
+            <option value="">— Select a service —</option>
+            <option>Shipment Receiving & Handling</option>
+            <option>Broker Referal & Support</option>
+            <option>Local Distribution</option>
+            <option>Onward Shipment Coordination</option>
+            <option>Administrative Document Sorting</option>
+            <option>Export Services</option>
+
+          </select>
+        </div>
+        <div class="flex flex-col gap-1.5 mb-5">
+          <label class="text-xs font-semibold text-navy tracking-wide">Tell us more</label>
+          <textarea id="fmessage" rows="4"
+            placeholder="Your specific requirements..."
+            class="px-4 py-3 border border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:border-gold transition-colors resize-y"></textarea>
+        </div>
+        <button onclick="submitForm()"
+          class="w-full bg-navy text-white font-semibold py-3.5 rounded-lg hover:bg-gold hover:text-navy transition-colors text-sm">
+          Send Enquiry →
+        </button>
+        <div id="formSuccess"
+          class="hidden mt-4 text-center py-4 px-5 bg-green-50 text-green-700 font-semibold rounded-lg text-sm">
+          ✅ Thank you! We'll get back to you within 24 hours.
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    function submitForm() {
+      const name = document.getElementById("fname").value.trim();
+      const company = document.getElementById("fcompany").value.trim();
+      const email = document.getElementById("femail").value.trim();
+      const phone = document.getElementById("fphone").value.trim();
+      const service = document.getElementById("fservice").value;
+      const message = document.getElementById("fmessage").value.trim();
+
+      if (!name || !email) {
+        alert("Please enter your name and email.");
+        return;
+      }
+
+      const btn = document.querySelector(
+        'button[onclick="submitForm()"]'
+      );
+
+      const originalText = btn.innerHTML;
+
+      btn.disabled = true;
+      btn.innerHTML = "Sending...";
+
+      const templateParams = {
+        name: name,
+        company: company,
+        email: email,
+        phone: phone,
+        service: service,
+        message: message,
+      };
+
+      emailjs
+        .send(
+          "service_wsrcw74",
+          "template_igxt822",
+          templateParams
+        )
+        .then(function () {
+          document
+            .getElementById("formSuccess")
+            .classList.remove("hidden");
+
+          [
+            "fname",
+            "fcompany",
+            "femail",
+            "fphone",
+            "fservice",
+            "fmessage",
+          ].forEach((id) => {
+            document.getElementById(id).value = "";
+          });
+
+          setTimeout(() => {
+            document
+              .getElementById("formSuccess")
+              .classList.add("hidden");
+          }, 6000);
+        })
+        .catch(function (error) {
+          console.error("EmailJS Error:", error);
+
+          alert(
+            "Sorry, there was a problem sending your enquiry. Please try again or contact us directly."
+          );
+        })
+        .finally(function () {
+          btn.disabled = false;
+          btn.innerHTML = originalText;
+        });
+    }
+  </script>
+  <footer class="bg-navy pt-16 pb-8 border-t border-gold/20">
+    <div class="px-[5%]">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-3 pt-8">
+        <p class="text-white/30 text-xs">
+          © 2025 MKR Trading. All rights reserved.
+        </p>
+        <p class="text-white/30 text-xs">
+          Customs Support · Export · Distribution
+        </p>
+      </div>
+    </div>
+
+    <a href="https://wa.me/2262249745" target="_blank" rel="noopener"
+      class="fixed bottom-7 right-7 z-50 w-14 h-14 rounded-full flex items-center justify-center text-2xl text-white shadow-lg hover:scale-110 transition-transform group"
+      style="
+        background: #25d366;
+        box-shadow: 0 6px 24px rgba(37, 211, 102, 0.45);
+      ">
+      <svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+        <path
+          d="M476.9 161.1C435 119.1 379.2 96 319.9 96C197.5 96 97.9 195.6 97.9 318C97.9 357.1 108.1 395.3 127.5 429L96 544L213.7 513.1C246.1 530.8 282.6 540.1 319.8 540.1L319.9 540.1C442.2 540.1 544 440.5 544 318.1C544 258.8 518.8 203.1 476.9 161.1zM319.9 502.7C286.7 502.7 254.2 493.8 225.9 477L219.2 473L149.4 491.3L168 423.2L163.6 416.2C145.1 386.8 135.4 352.9 135.4 318C135.4 216.3 218.2 133.5 320 133.5C369.3 133.5 415.6 152.7 450.4 187.6C485.2 222.5 506.6 268.8 506.5 318.1C506.5 419.9 421.6 502.7 319.9 502.7zM421.1 364.5C415.6 361.7 388.3 348.3 383.2 346.5C378.1 344.6 374.4 343.7 370.7 349.3C367 354.9 356.4 367.3 353.1 371.1C349.9 374.8 346.6 375.3 341.1 372.5C308.5 356.2 287.1 343.4 265.6 306.5C259.9 296.7 271.3 297.4 281.9 276.2C283.7 272.5 282.8 269.3 281.4 266.5C280 263.7 268.9 236.4 264.3 225.3C259.8 214.5 255.2 216 251.8 215.8C248.6 215.6 244.9 215.6 241.2 215.6C237.5 215.6 231.5 217 226.4 222.5C221.3 228.1 207 241.5 207 268.8C207 296.1 226.9 322.5 229.6 326.2C232.4 329.9 268.7 385.9 324.4 410C359.6 425.2 373.4 426.5 391 423.9C401.7 422.3 423.8 410.5 428.4 397.5C433 384.5 433 373.4 431.6 371.1C430.3 368.6 426.6 367.2 421.1 364.5z" />
+      </svg>
+      <span
+        class="absolute right-16 top-1/2 -translate-y-1/2 bg-navy text-white text-xs font-semibold px-3 py-1.5 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">Chat
+        on WhatsApp</span>
+    </a>
+    <script>
+      function toggleMobile() {
+        const m = document.getElementById("mobileMenu");
+        m.classList.toggle("hidden");
+        m.classList.toggle("flex");
+      }
+      function closeMobile() {
+        const m = document.getElementById("mobileMenu");
+        m.classList.add("hidden");
+        m.classList.remove("flex");
+      }
+      document.addEventListener("click", (e) => {
+        const m = document.getElementById("mobileMenu");
+        if (
+          m &&
+          !m.classList.contains("hidden") &&
+          !e.target.closest("nav") &&
+          !e.target.closest("#mobileMenu")
+        )
+          closeMobile();
+      });
+      document.querySelectorAll(".reveal").forEach((el, i) => {
+        new IntersectionObserver(
+          ([e]) => {
+            if (e.isIntersecting) {
+              setTimeout(() => el.classList.add("visible"), i * 80);
+            }
+          },
+          { threshold: 0.1 },
+        ).observe(el);
+      });
+    </script>
+</body>
+
+</html>

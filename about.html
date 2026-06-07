@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | MKR Trading</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="dist/style.css" />
+</head>
+
+<body class="bg-cream text-navy overflow-x-hidden">
+  <nav
+    class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-[5%] h-[68px] border-b border-gold/20"
+    style="background: rgba(11, 31, 58, 0.97); backdrop-filter: blur(8px)">
+    <a href="index.html" class="flex items-center"><img src="colored-logo.png" alt="MKR Trading"
+        class="h-14 w-auto" /></a>
+    <ul class="hidden lg:flex items-center gap-7 list-none">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link active">About</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="exports.html" class="nav-link">Exports</a></li>
+      <li><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li>
+        <a href="contact.html"
+          class="bg-gold text-navy text-xs font-bold px-5 py-2 rounded tracking-wider uppercase hover:bg-gold-light transition-colors">Get
+          in Touch</a>
+      </li>
+    </ul>
+    <button onclick="toggleMobile()" class="lg:hidden flex flex-col gap-1.5 p-1" aria-label="Menu">
+      <span class="w-6 h-0.5 bg-white block"></span>
+      <span class="w-6 h-0.5 bg-white block"></span>
+      <span class="w-6 h-0.5 bg-white block"></span>
+    </button>
+  </nav>
+  <div id="mobileMenu"
+    class="hidden fixed top-[68px] left-0 right-0 z-40 flex-col gap-4 px-[5%] py-6 border-t border-gold/20"
+    style="background: #0b1f3a">
+    <a href="index.html" onclick="closeMobile()"
+      class="text-white hover:text-gold text-sm font-medium border-b border-white/10 pb-3 transition-colors">Home</a>
+    <a href="about.html" onclick="closeMobile()"
+      class="text-white hover:text-gold text-sm font-medium border-b border-white/10 pb-3 transition-colors">About</a>
+    <a href="services.html" onclick="closeMobile()"
+      class="text-white hover:text-gold text-sm font-medium border-b border-white/10 pb-3 transition-colors">Services</a>
+    <a href="exports.html" onclick="closeMobile()"
+      class="text-white hover:text-gold text-sm font-medium border-b border-white/10 pb-3 transition-colors">Exports</a>
+    <a href="faq.html" onclick="closeMobile()"
+      class="text-white hover:text-gold text-sm font-medium border-b border-white/10 pb-3 transition-colors">FAQ</a>
+    <a href="contact.html" onclick="closeMobile()"
+      class="bg-gold text-navy text-sm font-bold px-5 py-3 rounded text-center hover:bg-gold-light transition-colors">Get
+      in Touch</a>
+  </div>
+  <div class="page-header">
+    <div class="relative">
+      <span class="section-label">Who We Are</span>
+      <h1 class="font-oswald text-5xl font-bold text-white tracking-wide mb-3">
+        About MKR Trading
+      </h1>
+      <p class="text-white/60 text-base max-w-xl leading-relaxed">
+        We are not the importer. We are your dedicated agent on the ground —
+        handling everything from the moment your shipment arrives to its final
+        destination.
+      </p>
+    </div>
+  </div>
+
+  <!-- STORY -->
+  <section class="bg-white py-20 px-[5%]">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+      <div class="reveal">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">Built to Solve a Real Problem</h2>
+
+        <p class="text-gray-500 leading-relaxed mb-4">
+          Foreign businesses shipping from international hubs face a massive
+          challenge. They lose time dealing with fragmented contacts, complex
+          customs procedures, and disconnected delivery networks.
+        </p>
+
+        <p class="text-gray-500 leading-relaxed mb-4">
+          MKR Trading eliminates that friction. We act as your single
+          on-ground coordinator, syncing everything that happens once your
+          cargo arrives—managing shipment receiving, handling broker
+          referrals, and organizing local carrier delivery.
+        </p>
+
+        <p class="text-gray-500 leading-relaxed mb-8">
+          We are never the importer. The goods remain yours throughout. We
+          simply represent your business on the ground to ensure your
+          logistics move transparently, legally, and exactly as you need.
+        </p>
+
+        <a href="contact.html" class="btn-primary">Work With Us</a>
+      </div>
+
+      <div class="relative rounded-xl p-10 overflow-hidden reveal"
+        style="background: linear-gradient(135deg, #0b1f3a 0%, #122b52 100%)">
+        <div class="absolute -top-8 -right-8 w-40 h-40 border border-gold/20 rounded-full"></div>
+        <div class="absolute -bottom-5 -left-5 w-28 h-28 border border-gold/15 rounded-full"></div>
+        <h3 class="font-oswald text-2xl text-white mb-3">
+          What Makes Us Different
+        </h3>
+        <p class="text-white/70 text-sm leading-relaxed mb-5">
+          Most clients have dealt with agents who over-promise and
+          under-deliver. MKR Trading keeps it simple — clear communication, no
+          surprises, full accountability at every step.
+        </p>
+        <ul class="flex flex-col gap-3">
+          <li class="flex items-start gap-3 text-white/85 text-sm">
+            <span class="text-gold font-bold flex-shrink-0 mt-0.5">✓</span>You
+            ship to us — we coordinate everything from there
+          </li>
+          <li class="flex items-start gap-3 text-white/85 text-sm">
+            <span class="text-gold font-bold flex-shrink-0 mt-0.5">✓</span>We
+            are your agent, not your importer — goods remain yours
+          </li>
+          <li class="flex items-start gap-3 text-white/85 text-sm">
+            <span class="text-gold font-bold flex-shrink-0 mt-0.5">✓</span>Broker referrals ensure your cargo is cleared
+            legally and on time
+          </li>
+          <li class="flex items-start gap-3 text-white/85 text-sm">
+            <span class="text-gold font-bold flex-shrink-0 mt-0.5">✓</span>Local distribution and international onward
+            transit organized
+          </li>
+          <li class="flex items-start gap-3 text-white/85 text-sm">
+            <span class="text-gold font-bold flex-shrink-0 mt-0.5">✓</span>One
+            contact number. One email. Zero confusion.
+          </li>
+          <li class="flex items-start gap-3 text-white/85 text-sm">
+            <span class="text-gold font-bold flex-shrink-0 mt-0.5">✓</span>Sourcing and export of scrap metal and
+            casting wax managed
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="py-20 px-[5%] bg-cream-dark">
+    <span class="section-label">Our Values</span>
+    <h2 class="section-title">What We Stand For</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-8">
+      <div class="bg-white rounded-xl p-7 border-l-4 border-gold card-hover reveal">
+        <div class="text-3xl mb-3">🎯</div>
+        <h4 class="font-oswald text-lg text-navy mb-2">Accountability</h4>
+        <p class="text-gray-500 text-sm leading-relaxed">
+          We take full responsibility for every shipment in our care. If there
+          is a problem, we own it and we fix it.
+        </p>
+      </div>
+      <div class="bg-white rounded-xl p-7 border-l-4 border-gold card-hover reveal">
+        <div class="text-3xl mb-3">🔍</div>
+        <h4 class="font-oswald text-lg text-navy mb-2">Transparency</h4>
+        <p class="text-gray-500 text-sm leading-relaxed">
+          No hidden steps, no vague updates. You know exactly what is
+          happening with your cargo at all times.
+        </p>
+      </div>
+      <div class="bg-white rounded-xl p-7 border-l-4 border-gold card-hover reveal">
+        <div class="text-3xl mb-3">⚖️</div>
+        <h4 class="font-oswald text-lg text-navy mb-2">
+          Operational Diligence
+        </h4>
+        <p class="text-gray-500 text-sm leading-relaxed">
+          Every shipment is coordinated with strict attention to legal
+          parameters. We do not cut corners — ever.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-xl p-7 border-l-4 border-gold card-hover reveal">
+        <div class="text-3xl mb-3">🤝</div>
+        <h4 class="font-oswald text-lg text-navy mb-2">Partnership</h4>
+        <p class="text-gray-500 text-sm leading-relaxed">
+          We treat every client as a long-term partner, not a one-time
+          transaction. Your success is our success.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="py-20 px-[5%]" style="background: linear-gradient(135deg, #0b1f3a 0%, #0f2647 100%)">
+    <div class="text-center mb-12">
+      <span class="section-label" style="color: #e8c96a">The Process</span>
+      <h2 class="section-title-light max-w-md mx-auto">How We Work</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+      <div class="hidden lg:block absolute top-10 left-[15%] right-[15%] h-px bg-gold/25"></div>
+
+      <!-- STEP 1 -->
+      <div class="text-center px-4 reveal">
+        <div
+          class="w-20 h-20 rounded-full border-2 border-gold flex items-center justify-center font-oswald text-2xl font-bold text-gold mx-auto mb-5 relative z-10"
+          style="background: rgba(201, 168, 76, 0.1)">
+          1
+        </div>
+        <h4 class="font-oswald text-lg text-white mb-2">You Ship to Us</h4>
+        <p class="text-white/60 text-sm leading-relaxed">
+          Send your goods to our receiving address. We coordinate on arrival
+          details and documentation beforehand.
+        </p>
+      </div>
+
+      <!-- STEP 2: BROKER HANDOFF OR DUTY PAID BYPASS -->
+      <div class="text-center px-4 reveal">
+        <div
+          class="w-20 h-20 rounded-full border-2 border-gold flex items-center justify-center font-oswald text-2xl font-bold text-gold mx-auto mb-5 relative z-10"
+          style="background: rgba(201, 168, 76, 0.1)">
+          2
+        </div>
+        <h4 class="font-oswald text-lg text-white mb-2">Broker Handoff</h4>
+        <p class="text-white/60 text-sm leading-relaxed">
+          We transfer your documents to licensed customs brokers for official
+          clearance. If your shipment is already duty-paid, no broker referral
+          is required.
+        </p>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="text-center px-4 reveal">
+        <div
+          class="w-20 h-20 rounded-full border-2 border-gold flex items-center justify-center font-oswald text-2xl font-bold text-gold mx-auto mb-5 relative z-10"
+          style="background: rgba(201, 168, 76, 0.1)">
+          3
+        </div>
+        <h4 class="font-oswald text-lg text-white mb-2">
+          We Receive & Check
+        </h4>
+        <p class="text-white/60 text-sm leading-relaxed">
+          We receive the cleared shipment at our facility, inspect it, and
+          confirm all sorting metrics match your order profile.
+        </p>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="text-center px-4 reveal">
+        <div
+          class="w-20 h-20 rounded-full border-2 border-gold flex items-center justify-center font-oswald text-2xl font-bold text-gold mx-auto mb-5 relative z-10"
+          style="background: rgba(201, 168, 76, 0.1)">
+          4
+        </div>
+        <h4 class="font-oswald text-lg text-white mb-2">
+          Organized Dispatch
+        </h4>
+        <p class="text-white/60 text-sm leading-relaxed">
+          We organize local distribution or arrange international onward
+          transit through trusted third-party carrier networks.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 px-[5%] bg-cream-dark text-center">
+    <h2 class="font-oswald text-3xl text-navy font-bold mb-3">
+      Ready to Get Started?
+    </h2>
+    <p class="text-gray-500 mb-8">
+      Tell us about your shipment and let's build a reliable partnership.
+    </p>
+    <div class="flex flex-wrap gap-4 justify-center">
+      <a href="contact.html" class="btn-primary">Contact Us</a>
+      <a href="services.html" class="btn-outline-navy">View Our Services</a>
+    </div>
+  </section>
+  <footer class="bg-navy pt-16 pb-8 border-t border-gold/20">
+    <div class="px-[5%]">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-3 pt-8">
+        <p class="text-white/30 text-xs">
+          © 2025 MKR Trading. All rights reserved.
+        </p>
+        <p class="text-white/30 text-xs">
+          Customs Support · Export · Distribution
+        </p>
+      </div>
+    </div>
+  </footer>
+  <a href="https://wa.me/2262249745" target="_blank" rel="noopener"
+      class="fixed bottom-7 right-7 z-50 w-14 h-14 rounded-full flex items-center justify-center text-2xl text-white shadow-lg hover:scale-110 transition-transform group"
+      style="
+        background: #25d366;
+        box-shadow: 0 6px 24px rgba(37, 211, 102, 0.45);
+      ">
+      <svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+        <path
+          d="M476.9 161.1C435 119.1 379.2 96 319.9 96C197.5 96 97.9 195.6 97.9 318C97.9 357.1 108.1 395.3 127.5 429L96 544L213.7 513.1C246.1 530.8 282.6 540.1 319.8 540.1L319.9 540.1C442.2 540.1 544 440.5 544 318.1C544 258.8 518.8 203.1 476.9 161.1zM319.9 502.7C286.7 502.7 254.2 493.8 225.9 477L219.2 473L149.4 491.3L168 423.2L163.6 416.2C145.1 386.8 135.4 352.9 135.4 318C135.4 216.3 218.2 133.5 320 133.5C369.3 133.5 415.6 152.7 450.4 187.6C485.2 222.5 506.6 268.8 506.5 318.1C506.5 419.9 421.6 502.7 319.9 502.7zM421.1 364.5C415.6 361.7 388.3 348.3 383.2 346.5C378.1 344.6 374.4 343.7 370.7 349.3C367 354.9 356.4 367.3 353.1 371.1C349.9 374.8 346.6 375.3 341.1 372.5C308.5 356.2 287.1 343.4 265.6 306.5C259.9 296.7 271.3 297.4 281.9 276.2C283.7 272.5 282.8 269.3 281.4 266.5C280 263.7 268.9 236.4 264.3 225.3C259.8 214.5 255.2 216 251.8 215.8C248.6 215.6 244.9 215.6 241.2 215.6C237.5 215.6 231.5 217 226.4 222.5C221.3 228.1 207 241.5 207 268.8C207 296.1 226.9 322.5 229.6 326.2C232.4 329.9 268.7 385.9 324.4 410C359.6 425.2 373.4 426.5 391 423.9C401.7 422.3 423.8 410.5 428.4 397.5C433 384.5 433 373.4 431.6 371.1C430.3 368.6 426.6 367.2 421.1 364.5z" />
+      </svg>
+      <span
+        class="absolute right-16 top-1/2 -translate-y-1/2 bg-navy text-white text-xs font-semibold px-3 py-1.5 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">Chat
+        on WhatsApp</span>
+    </a>
+  <script>
+    function toggleMobile() {
+      const m = document.getElementById("mobileMenu");
+      m.classList.toggle("hidden");
+      m.classList.toggle("flex");
+    }
+    function closeMobile() {
+      const m = document.getElementById("mobileMenu");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+    document.addEventListener("click", (e) => {
+      const m = document.getElementById("mobileMenu");
+      if (
+        m &&
+        !m.classList.contains("hidden") &&
+        !e.target.closest("nav") &&
+        !e.target.closest("#mobileMenu")
+      )
+        closeMobile();
+    });
+    document.querySelectorAll(".reveal").forEach((el, i) => {
+      new IntersectionObserver(
+        ([e]) => {
+          if (e.isIntersecting) {
+            setTimeout(() => el.classList.add("visible"), i * 80);
+          }
+        },
+        { threshold: 0.1 },
+      ).observe(el);
+    });
+  </script>
+</body>
+
+</html>
