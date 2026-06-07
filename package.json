@@ -3,8 +3,7 @@
   "version": "1.0.0",
   "description": "MKR Trading website — Tailwind CSS + Vanilla JS",
   "scripts": {
-    "build": "tailwindcss -i ./src/input.css -o ./dist/style.css --minify",
-    "dev":   "tailwindcss -i ./src/input.css -o ./dist/style.css --watch"
+    "build": ""
   },
   "devDependencies": {
     "tailwindcss": "^3.4.0"
